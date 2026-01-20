@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Criado com a Lasy",
-  description: "Projeto criado com Lasy AI",
+  title: "Desafio 30 Dias - Transforme seu Corpo",
+  description: "App completo de desafio fitness com exercícios em casa e plano alimentar personalizado para perda de peso ou ganho de massa muscular",
 };
 
 export default function RootLayout({
